@@ -12,9 +12,13 @@ Provide visualization and path analysis for verification
 Project Highlights
 
 ✅ Real-time 3D obstacle avoidance
+
 ✅ Path analysis: efficiency, length, safety
+
 ✅ AI-based movement prediction using the Sequential_9 model
+
 ✅ Custom Python environment for path planning
+
 ✅ Telegram bot for input/output & video generation
 Technologies & Tools
 
@@ -103,8 +107,11 @@ Architecture Diagram: images/architecture.png
 Sequence Diagram: images/sequence.png
 
 Use Case: images/usecase.png
+
 👥 Team Members
+
 Sriram V V V N S M Praneeta
+
 Batta Layasri
 
 Sommisetti Leelavathi
